@@ -7,6 +7,6 @@ IdeaVim can be used with IntellIJ IDEA, RubyMine, PyCharm, PhpStorm and WebStorm
 ### Project resources
 
 * Issue tracker: [[http://youtrack.jetbrains.net/issues/VIM]]
-* Builds can be downloaded here: [[http://teamcity.jetbrains.com/project.html?projectId=project55&tab=projectOverview]]
+* Builds can be downloaded here: [[http://teamcity.jetbrains.com/project.html?projectId=project55]]
 
 
