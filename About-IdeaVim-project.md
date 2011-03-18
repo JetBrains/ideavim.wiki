@@ -2,7 +2,7 @@
 
 This plugin attempts to emulate the functionality of VIM within IntelliJ platform based products. It
 actually emulates 'gvim' more than 'vim'. 
-IdeaVim can be used with IntellIJ IDEA, RubyMine, PyCharm, PhpStorm and WebStorm ides.
+IdeaVim can be used with IntellIJ IDEA, RubyMine, PyCharm, PhpStorm and WebStorm IDEs.
 
 ### Project resources
 
