@@ -10,8 +10,12 @@ With the help of the select mode, you can immediately enter the variable name du
 
 ## What if I want to use visual mode during refactoring?
 
-Select mode is controlled by the `keymodel` and `selectmode` options. Remove `template` from the `selectmode` option to adjust this behavior.  
-`set selectmode-=template`
+Select mode is controlled by the `keymodel`, `selectmode` and `idearefactormode` options. Set `idearefactormode` to `visual` to adjust this behavior.  
+`set idearefactormode=visual`
+
+## What if I don't want to change the mode during refactoring?
+
+`set idearefactormode=keep`
 
 # See Also
 
