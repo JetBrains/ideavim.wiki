@@ -64,3 +64,10 @@ Plug 'nerdtree'
 | `m`     |  Display the NERDTree menu                              | `g:NERDTreeMapMenu`            |
 | `q`     |  Close the NERDTree window                              | `g:NERDTreeMapQuit`            |
 | `A`     |  Zoom (maximize/minimize) the NERDTree window           | `g:NERDTreeMapToggleZoom`      |
+
+### Troubleshooting
+
+If you see the the file is opened automatically on every movement in the Project View (`j`, `k`, etc.)
+please make sure that you have "Open Files with Single click" disabled.
+
+<img src="images/disable-one-click.gif" alt="Disable one click"/>
