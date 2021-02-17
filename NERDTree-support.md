@@ -70,4 +70,4 @@ Plug 'nerdtree'
 If you see the the file is opened automatically on every movement in the Project View (`j`, `k`, etc.)
 please make sure that you have "Open Files with Single click" disabled.
 
-<img src="images/disable-one-click.gif" alt="Disable one click"/>
+<img src="images/disable-one-click.png" alt="Disable one click"/>
