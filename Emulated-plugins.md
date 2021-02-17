@@ -16,7 +16,7 @@ in `~/.ideavimrc`.
 
 Available extensions:
 
-##  easymotion
+## easymotion
 
 * Setup:
     * Install [IdeaVim-EasyMotion](https://plugins.jetbrains.com/plugin/13360-ideavim-easymotion/)
@@ -33,7 +33,20 @@ Available extensions:
 * Emulates [vim-easymotion](https://github.com/easymotion/vim-easymotion)
 * Commands: All commands with the mappings are supported. See the [full list of supported commands](https://github.com/AlexPl292/IdeaVim-EasyMotion#supported-commands).
 
-##  surround
+## NERDTree
+* Setup: `set NERDTree`
+    * <details>
+      <summary>Alternative vim-plug / vundle syntax</summary>
+      <code>Plug 'https://github.com/preservim/nerdtree'</code>
+      <br/>
+      <code>Plug 'preservim/nerdtree'</code>
+      <br/>
+      <code>Plug 'nerdtree'</code>
+      </details>
+* Emulates [NERDTree](https://github.com/preservim/nerdtree)
+* Commands: [[see here|NERDTree-support]]
+
+## surround
 
 * Setup: `set surround`
     * <details>
