@@ -24,7 +24,12 @@ Plug 'nerdtree'
 </details>
 
 
+### Preview
+
+<details>
+<summary>Click to the the preview</summary>
 <img src="images/nerdtree.gif" alt="NERDTree example"/>
+</details>
 
 ### Supported commands
 
@@ -48,17 +53,14 @@ Plug 'nerdtree'
 | O     |  Recursively open the selected directory                | `g:NERDTreeMapOpenRecursively` |
 | x     |  Close the current nodes parent                         | `g:NERDTreeMapCloseDir`        |
 | X     |  Recursively close all children of the current node     | `g:NERDTreeMapCloseChildren`   |
-| 
 | P     |  Jump to the root node                                  | `g:NERDTreeMapJumpRoot`        |
 | p     |  Jump to current nodes parent                           | `g:NERDTreeMapJumpParent`      | 
 | K     |  Jump up inside directories at the current tree depth   | `g:NERDTreeMapJumpFirstChild`  |
 | J     |  Jump down inside directories at the current tree depth | `g:NERDTreeMapJumpLastChild`   |
 | <C-J> |  Jump down to next sibling of the current directory     | `g:NERDTreeMapJumpNextSibling` |
 | <C-K> |  Jump up to previous sibling of the current directory   | `g:NERDTreeMapJumpPrevSibling` |
-|
 | r     |  Recursively refresh the current directory              | `g:NERDTreeMapRefresh`         |
 | R     |  Recursively refresh the current root                   | `g:NERDTreeMapRefreshRoot`     |
 | m     |  Display the NERDTree menu                              | `g:NERDTreeMapMenu`            |
-| 
 | q     |  Close the NERDTree window                              | `g:NERDTreeMapQuit`            |
 | A     |  Zoom (maximize/minimize) the NERDTree window           | `g:NERDTreeMapToggleZoom`      |
