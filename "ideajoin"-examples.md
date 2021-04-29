@@ -55,4 +55,4 @@ sb.append("a");           ->       sb.append("a").append("b");
 sb.append("b");
 ```
 
-And other functions provided by the plugins.
+And other features provided by the plugins.
