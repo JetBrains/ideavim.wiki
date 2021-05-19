@@ -2,7 +2,7 @@
 
 [To Be Released]
 
-IdeaVim allows defining handlers for the shortcuts that exist for both IDE and vim (e.g. <C-C>).
+IdeaVim allows defining handlers for the shortcuts that exist for both IDE and vim (e.g. `<C-C>`).
 
 ```vim
 " Use ctrl-c as an ide shortcut in normal and visual modes
