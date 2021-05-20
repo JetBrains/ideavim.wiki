@@ -198,7 +198,7 @@ Available extensions:
 * Emulates [vim-highlightedyank](https://github.com/machakann/vim-highlightedyank)
 * By [KostkaBrukowa](https://github.com/KostkaBrukowa)
 
-## vim-paragraph-motion [To Be Released]
+## vim-paragraph-motion
 
 * Setup: `set vim-paragraph-motion`
     * <details>

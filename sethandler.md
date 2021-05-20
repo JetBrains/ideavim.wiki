@@ -1,7 +1,5 @@
 # Configuring conflicting keys via .ideavimrc
 
-[To Be Released]
-
 IdeaVim allows defining handlers for the shortcuts that exist for both IDE and vim (e.g. `<C-C>`).
 
 ```vim
