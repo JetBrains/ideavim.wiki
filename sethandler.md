@@ -26,11 +26,9 @@ Examples:
  - `i-v:vim` - use vim handler in normal, visual, and select modes
  - `a:ide` - use IDE handler in all modes
 
-Using `sethandler` you can define handlers for a single shortcut:
-`sethandler <C-A> n:vim i-x:ide` -
-use as vim shortcut in normal mode and as ide shortcut in insert and visual modes for `ctrl-A`,
-or you can set up handlers for all shortcuts by avoiding shortcut definition: `sethandler n:vim i:ide` -
-use vim handlers in normal mode and ide handlers in insert _for all shortcuts_.
+By using `sethandler` you can define handlers:
+ - For a single shortcut: `sethandler <C-A> n:vim i-x:ide` - use vim handler in normal mode and IDE handler in insert and visual modes,
+ - For all shortcuts: `sethandler n:vim i:ide` - use vim handlers in normal mode and IDE handlers in insert mode.
 
 If the definition of the handler is missing for some mode, it defaults to `vim`:
 `sethandler <C-X> i:ide` - use IDE handler in insert mode and vim handler in all other modes.
