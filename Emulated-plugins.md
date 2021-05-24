@@ -217,3 +217,19 @@ Available extensions:
       </details>
 * Emulates [vim-paragraph-motion](https://github.com/dbakker/vim-paragraph-motion)
 
+## vim-indent-object
+
+[To Be Released]
+
+* Setup: `set textobj-indent`
+    * <details>
+      <summary>Alternative vim-plug / vundle syntax</summary>
+      <code>Plug 'https://github.com/michaeljsmith/vim-indent-object'</code>
+      <br/>
+      <code>Plug 'michaeljsmith/vim-indent-object'</code>
+      <br/>
+      <code>Plug 'vim-indent-object'</code>
+      </details>
+* Emulates [vim-indent-object](https://github.com/michaeljsmith/vim-indent-object)
+* Additional text objects: `ai`, `ii`, `aI`
+* By [Shrikant Sharat Kandula](https://github.com/sharat87)
