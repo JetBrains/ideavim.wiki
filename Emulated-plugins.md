@@ -219,8 +219,6 @@ Available extensions:
 
 ## vim-indent-object
 
-[To Be Released]
-
 * Setup: `set textobj-indent`
     * <details>
       <summary>Alternative vim-plug / vundle syntax</summary>
