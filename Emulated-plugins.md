@@ -231,3 +231,16 @@ Available extensions:
 * Emulates [vim-indent-object](https://github.com/michaeljsmith/vim-indent-object)
 * Additional text objects: `ai`, `ii`, `aI`
 * By [Shrikant Sharat Kandula](https://github.com/sharat87)
+
+## matchit.vim [To Be Released]
+
+* Setup: `set matchit`
+    * <details>
+      <summary>Alternative vim-plug / vundle syntax</summary>
+      <code>Plug 'vim-matchit'</code>
+      <br/>
+      <code>Plug 'chrisbra/matchit'</code>
+      </details>
+* Emulates [matchit.vim](https://github.com/chrisbra/matchit)
+* Currently works for HTML/XML and ruby
+* By [Martin Yzeiri](https://github.com/myzeiri)
