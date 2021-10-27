@@ -232,7 +232,7 @@ Available extensions:
 * Additional text objects: `ai`, `ii`, `aI`
 * By [Shrikant Sharat Kandula](https://github.com/sharat87)
 
-## matchit.vim [To Be Released]
+## matchit.vim
 
 * Setup: `set matchit`
     * <details>
