@@ -234,10 +234,12 @@ Available extensions:
 
 ## matchit.vim
 
-* Setup: `Plug 'chrisbra/matchit'`
+* Setup: `packadd matchit`
     * <details>
       <summary>Alternative vim-plug / vundle syntax</summary>
       <code>Plug 'vim-matchit'</code>
+      <br/>
+      <code>Plug 'chrisbra/matchit'</code>
       <br/>
       <code>set matchit</code>
       </details>
