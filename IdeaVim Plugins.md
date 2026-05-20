@@ -16,6 +16,65 @@ in `~/.ideavimrc`. E.g. `set nosurround`.
 Available plugins:
 
 <details>
+<summary><h2>abolish: Case-aware substitute and coercion mappings between case styles</h2></summary>
+
+Original plugin: [vim-abolish](https://github.com/tpope/vim-abolish).
+
+### Summary:
+Coercion mappings (`crs`/`cr_`, `crm`/`crp`, `crc`, `cru`/`crU`, `cr-`/`crk`, `cr.`, `cr<Space>`, `crt`)
+recase the word under the cursor between snake_case, MixedCase, camelCase, UPPER_SNAKE, kebab-case,
+dot.case, space case and Title Case. `:Subvert` (alias `:S`) is a case-aware `:substitute` that
+handles all case variants and `{a,b,c}` brace alternatives in a single command. With only a pattern
+(`:S/foo/` or `:S?foo?`) it does a case-aware forward or backward search instead.
+
+### Setup:
+- Add the following command to `~/.ideavimrc`: `Plug 'tpope/vim-abolish'`
+    <details>
+      <summary>Alternative syntax</summary>
+      <code>Plugin 'tpope/vim-abolish'</code>
+      <br/>
+      <code>Plug 'https://github.com/tpope/vim-abolish'</code>
+      <br/>
+      <code>Plug 'vim-abolish'</code>
+      <br/>
+      <code>set abolish</code>
+      </details>
+
+### Instructions
+
+https://github.com/tpope/vim-abolish/blob/master/doc/abolish.txt
+
+`:Abolish` (insert-mode auto-correcting abbreviations) is not supported.
+
+By default each `cr<x>` mapping recases the inner word under the cursor.
+To get tpope-style motion support (`crsiw`, `crsap`, `crs2w`, …) remap to the
+per-style operator `<Plug>` mappings:
+
+```
+nmap crs <Plug>(abolish-coerce-snake)
+nmap crm <Plug>(abolish-coerce-pascal)
+nmap crc <Plug>(abolish-coerce-camel)
+nmap cru <Plug>(abolish-coerce-upper_snake)
+nmap cr- <Plug>(abolish-coerce-kebab)
+nmap cr. <Plug>(abolish-coerce-dot)
+nmap cr<Space> <Plug>(abolish-coerce-space)
+nmap crt <Plug>(abolish-coerce-title)
+```
+
+To bind extra trigger characters, set `g:abolish_coercions` *before* enabling
+the plugin. Each entry maps a single character to the name of a built-in case
+style (case-insensitive: `snake`, `pascal`, `camel`, `upper_snake`, `kebab`,
+`dot`, `space`, `title`).
+
+```
+let g:abolish_coercions = {'q': 'kebab', 'x': 'upper_snake'}
+```
+
+After this, `crq` recases to kebab-case and `crx` to UPPER_SNAKE.
+
+</details>
+
+<details>
 <summary><h2>anyobject: Useful text objects like functions, arguments, classes, loops, list items, block comments, and more.</h2></summary>
 
 ### Summary:
